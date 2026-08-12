@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Photo Gallery",
+			"type": "process",
+			"command": "dotnet",
+			"args": ["run"],
+			"group": "build",
+			"isBackground": true,
+			"problemMatcher": "$msCompile"
+		}
+	]
+}
